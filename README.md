@@ -141,4 +141,10 @@ python run_audit_2_9.py
 
 ## 👥 Tim Pengembang
 
+| Nama                   | NPM         | Peran / Tugas                        |
+| :--------------------- | :---------- | :----------------------------------- |
+| **Yusep Muhamad Nurhakim** | **247006111186** |
+| **Atha Azaria Arifin** | **247006111185** | 
+| **Nazla Zulfa RR** | **247006111189** | 
+
 Proyek ini disusun untuk pemenuhan tugas **UAS Keamanan Informasi**, Program Studi Informatika, Universitas Siliwangi.
