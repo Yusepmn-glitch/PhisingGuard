@@ -142,3 +142,9 @@ python run_audit_2_9.py
 ## 👥 Tim Pengembang
 
 Proyek ini disusun untuk pemenuhan tugas **UAS Keamanan Informasi**, Program Studi Informatika, Universitas Siliwangi.
+
+| Nama | NPM | Peran / Tugas |
+| :--- | :---: | :--- |
+| **Yusep Muhamad Nurhakim** | `247006111186` | Lead Developer, Backend REST API (FastAPI & SQLite), Integrasi Sistem, serta Konfigurasi Deployment (Railway & Vercel) |
+| **Atha Azaria Arifin** | `247006111185` | Machine Learning Engineer: Audit Dataset PhiUSIIL, Ekstraksi 16 Fitur Leksikal Deterministik, Pelatihan & Validasi Model Random Forest v3.0 (*Zero-Leakage*) |
+| **Nazla Zulfa RR** | `247006111189` | Frontend Developer (React, TypeScript, Tailwind CSS), Pengujian Fungsional & Endpoint API, serta Penyusunan Dokumentasi & Laporan UAS |
