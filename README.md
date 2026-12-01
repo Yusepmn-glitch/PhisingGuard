@@ -145,6 +145,6 @@ Proyek ini disusun untuk pemenuhan tugas **UAS Keamanan Informasi**, Program Stu
 
 | Nama | NPM | Peran / Tugas |
 | :--- | :---: | :--- |
-| **Yusep Muhamad Nurhakim** | `247006111186` | Lead Developer, Backend REST API (FastAPI & SQLite), Integrasi Sistem, serta Konfigurasi Deployment (Railway & Vercel) |
+| **Yusep Muhamad Nurhakim** | `247006111186` | Lead & Full-Stack Developer: Pengembangan Frontend (React, TypeScript, Tailwind CSS), Backend REST API (FastAPI & SQLite), Integrasi Sistem, serta Konfigurasi Deployment (Railway & Vercel) |
 | **Atha Azaria Arifin** | `247006111185` | Machine Learning Engineer: Audit Dataset PhiUSIIL, Ekstraksi 16 Fitur Leksikal Deterministik, Pelatihan & Validasi Model Random Forest v3.0 (*Zero-Leakage*) |
-| **Nazla Zulfa RR** | `247006111189` | Frontend Developer (React, TypeScript, Tailwind CSS), Pengujian Fungsional & Endpoint API, serta Penyusunan Dokumentasi & Laporan UAS |
+| **Nazla Zulfa RR** | `247006111189` | Quality Assurance & Technical Writer: Pengujian Fungsional Aplikasi, Pengujian Endpoint API & Uji Kasus URL, Dokumentasi Teknis, serta Penyusunan Laporan Akhir UAS |
